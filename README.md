@@ -1,6 +1,6 @@
 <!-- 💻 TECHNICAL HEADER GIF -->
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="200" />
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnpkZzhiZzR5eWR3c3lubjBkc3ZubHR6bzVyaXFjYmp3M3N5ejhwOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" height="200" />
 </div>
 
 <br/>
