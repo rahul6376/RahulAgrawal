@@ -22,7 +22,7 @@
 
 <!-- ⌨️ TYPING ANIMATION -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Hey+%F0%9F%91%8B+I'm+Rahul+Agrawal;Java+Developer;DSA+Enthusiast+in+Java;Exploring+Web+Development+%26+AI;Always+Learning+%26+Building!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Hey+%F0%9F%91%8B+I'm+Rahul+Agrawal;Java+Developer;DSA+Enthusiast+in+Java;Java+Developer+%26+AI;Always+Learning+%26+Building!" />
 </h1>
 
 ---
