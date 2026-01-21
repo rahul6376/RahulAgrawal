@@ -29,8 +29,8 @@
 
 ### 🚀 About Me
 
-- 🔥 Practicing **DSA in Java**  
-- 💡 Currently Learning: **DSA , Java , Web Development , AI/ML**  
+- 🔥 Practicing **Java Fullstack**  
+- 💡 Currently Learning: **Java , Web Development , DSA**  
 - 🛠️ Building: Small Projects & Web Apps  
 - 📍 Computer Science Student | 2nd Year  
 - 📬 Contact me at: **rahulag6376@gmail.com**
